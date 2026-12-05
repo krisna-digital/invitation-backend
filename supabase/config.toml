@@ -1,0 +1,40 @@
+project_id = "krisna-invitation"
+
+[auth]
+enable_signup = false
+site_url = "https://krisna-digital.github.io/invitation-editor/"
+
+# JWT diverifikasi di dalam fungsi (requireAdmin / sesi sender).
+[functions.admin-create-invitation]
+verify_jwt = false
+
+[functions.admin-publish-invitation]
+verify_jwt = false
+
+[functions.admin-update-invitation]
+verify_jwt = false
+
+[functions.admin-upload-asset]
+verify_jwt = false
+
+[functions.create-access-token]
+verify_jwt = false
+
+[functions.revoke-access-token]
+verify_jwt = false
+
+[functions.sender-get-invitations]
+verify_jwt = false
+
+[functions.sender-validate-session]
+verify_jwt = false
+
+[functions.validate-sender-token]
+verify_jwt = false
+
+[functions.viewer-get-invitation]
+verify_jwt = false
+
+[functions.viewer-submit-rsvp]
+verify_jwt = false
+
